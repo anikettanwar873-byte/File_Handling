@@ -32,39 +32,6 @@ A clean, modern web interface for basic file handling in Python. Create, read, u
 
 ---
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/anikettanwar873-byte/File_Handling.git
-cd File_Handling
-```
-
-### 2. (Optional) Create a virtual environment
-
-```bash
-python -m venv venv
-source venv/bin/activate      # macOS / Linux
-venv\Scripts\activate         # Windows
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the app
-
-```bash
-streamlit run app.py
-```
-
-The app opens automatically at `http://localhost:8501`.
-
----
-
 ## 📖 How to Use
 
 | Page | What it does |
